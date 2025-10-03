@@ -1,0 +1,5 @@
+# Large data / models (keep out of Git)
+test_cards.zip
+training/data/
+*.zip
+*.pth
